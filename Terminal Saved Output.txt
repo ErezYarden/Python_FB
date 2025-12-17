@@ -1,0 +1,44 @@
+Last login: Wed Oct 29 13:20:47 on console
+erezyarden@Erezs-MacBook-Air ~ % cd /Users/erezyarden/PycharmProjects/helloWorld
+erezyarden@Erezs-MacBook-Air helloWorld % cd /Users/erezyarden/PycharmProjects/helloWorld/project25
+cd: no such file or directory: /Users/erezyarden/PycharmProjects/helloWorld/project25
+erezyarden@Erezs-MacBook-Air helloWorld % cd /Users/erezyarden/PycharmProjects/helloWorld          
+erezyarden@Erezs-MacBook-Air helloWorld % cd /Users/erezyarden/PycharmProjects/helloWorld/Project 25 Programs
+cd: too many arguments
+erezyarden@Erezs-MacBook-Air helloWorld % cd /Users/erezyarden/PycharmProjects/helloWorld/Project 25 Programs
+cd: too many arguments
+erezyarden@Erezs-MacBook-Air helloWorld % python /Users/erezyarden/PycharmProjects/helloWorld/Project 25 Programs/Main95.py
+zsh: command not found: python
+erezyarden@Erezs-MacBook-Air helloWorld % cd /Users/erezyarden/PycharmProjects/helloWorld/Project_25_Programs             
+erezyarden@Erezs-MacBook-Air Project_25_Programs % python Main95.py
+zsh: command not found: python
+erezyarden@Erezs-MacBook-Air Project_25_Programs % python3 Main95.py
+Hello World
+What is your name?: Erez
+Hello Erez
+erezyarden@Erezs-MacBook-Air Project_25_Programs % 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
